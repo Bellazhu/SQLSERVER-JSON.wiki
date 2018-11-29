@@ -2,7 +2,7 @@
 -- Create the data type  IF EXISTS (SELECT * FROM sys.types WHERE name LIKE 'Hierarchy')
   DROP TYPE dbo.Hierarchy
 go
-CREATE TYPE dbo.Hierarchy AS TABLE
+CREATE TYPE dbo.H# ierarchy AS TABLE
 (
    element_id INT NOT NULL, /* internal surrogate primary key gives the order of parsing and the list order */
    sequenceNo [int] NULL, /* the place in the sequence for the element */
